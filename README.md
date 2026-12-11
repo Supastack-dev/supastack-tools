@@ -1,7 +1,8 @@
-# supastack-tools: the full source code
+# supastack-tools: the full source code (of the tools)
+DISCLAIMER: These are some free tools for the community and has nothing to do with our source code.
 
 I was the dev at supastack. This morning
-[@realchendahuang](https://x.com/realchendahuang) fired me.
+someone(imaginary) fired me.
 
 So here it is. Every tool from supastack.dev. The SaaS pricing page
 generator, the Supabase RLS policy generator, the i18n key checker, the
