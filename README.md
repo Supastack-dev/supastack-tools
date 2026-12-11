@@ -30,7 +30,7 @@ Easy.
 Fair. [supastack.dev](https://supastack.dev) ships all of that already
 wired together. One payment, the whole kit is yours.
 
-(Please don't tell [@realchendahuang](https://x.com/realchendahuang) I
+(Please don't tell someone-imaginary I
 said that.)
 
 Licensed under MIT, see [LICENSE](LICENSE). It was already open source —
