@@ -33,5 +33,5 @@ wired together. One payment, the whole kit is yours.
 (Please don't tell someone-imaginary I
 said that.)
 
-Licensed under MIT, see [LICENSE](LICENSE). It was already open source —
+Licensed under MITNA-1.0 (MIT + NO ANTHROPIC), see [LICENSE](LICENSE). It was already open source —
 now it's open source *and* petty.
